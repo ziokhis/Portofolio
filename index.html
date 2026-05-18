@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <a href="#" class="logo">Fernanda Ziyad</a>
+      <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="bx bx-menu" id="menu-icon"></div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+      <div class="home-content">
+        <h3>Hello, Saya</h3>
+        <h1>Fernanda Ziyad</h1>
+        <h3>Sebagai <span class="multiple-text"></span></h3>
+        <div class="social-media">
+          <a href="#"><i class='bx bxl-facebook'></i></a>
+          <a href="#"><i class='bx bxl-twitter'></i></a>
+          <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        
+      </div>
+      <div class="home-img">
+        <img src="profile.png" alt="Profile Picture">
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="about-content">
+        <h2 class="heading">Tentang <span> Saya </span></h2>
+        <h3 class="about-subtitle">UI/UX Designer & Front End Developer</h3>
+        <div class="about-wrapper">
+          <div class="about-main">
+            <p>Saya adalah Junior Front-End Developer dan UI/UX Designer yang fokus membuat website modern, responsif, dan mudah digunakan. Saya menggabungkan desain yang bersih dengan pengalaman pengguna yang jelas dan fungsional.</p>
+            <p>Saya berpengalaman menggunakan HTML, CSS, JavaScript, Bootstrap, PHP, dan Laravel untuk membangun website yang rapi dan konsisten. Selain estetika, saya menjaga struktur kode dan alur pengguna agar setiap halaman terasa intuitif.</p>
+            <p>Saya juga telah bekerja di bidang Data Annotation, menangani klasifikasi dan validasi dokumen agar data siap dipakai. Saya terus belajar teknologi baru untuk meningkatkan kualitas desain dan pengembangan web.</p>
+            <div class="more-text">
+              <p>Saya siap membantu membuat antarmuka yang profesional, mudah dinavigasi, dan efisien untuk pengguna.</p>
+              <p>Saya selalu menjaga detail desain dan performa agar hasil akhir tidak hanya menarik, tetapi juga cepat dan nyaman digunakan.</p>
+            </div>
+            <button class="btn" id="about-toggle">Lihat Selengkapnya</button>
+          </div>
+          <div class="about-cards">
+            <div class="about-card">
+              <h4>Keahlian</h4>
+              <p>HTML, CSS, JavaScript, Bootstrap, PHP, Laravel</p>
+            </div>
+            <div class="about-card">
+              <h4>Fokus</h4>
+              <p>Desain bersih, UX intuitif, aksesibilitas, performa mobile</p>
+            </div>
+            <div class="about-card">
+              <h4>Nilai Kerja</h4>
+              <p>Keteraturan, ketepatan, kolaborasi, dan peningkatan berkelanjutan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <h2 class="heading">My <span>Services</span></h2>
+      <div class="services-container">
+        <div class="services-box">
+          <i class='bx bx-code-alt'></i>
+          <h3>Web Developer</h3>
+          <p>Saya adalah seorang Junior Web Developer yang memiliki minat dalam pengembangan website modern, responsif, dan fungsional. Saya terus mengembangkan kemampuan dalam membangun serta mengelola website menggunakan teknologi web untuk menciptakan sistem yang efektif dan mudah digunakan. </p>
+          <a href="#portfolio" class="btn">Read More</a>
+        </div>
+        <div class="services-box">
+          <i class='bx bx-palette'></i>
+          <h3>UI/UX</h3>
+          <p>Saya adalah seorang Junior Front-End Developer yang berfokus pada pembuatan tampilan website yang interaktif, responsif, dan nyaman digunakan. Saya senang mengubah desain menjadi website yang modern dengan memperhatikan detail visual dan pengalaman pengguna.</p>
+          <a href="#portfolio" class="btn">Read More</a>
+        </div>
+        <div class="services-box">
+          <i class='bx bx-mobile-alt'></i>
+          <h3>Junior Front-End Developer</h3>
+          <p>Saya adalah seorang Junior UI/UX Designer yang tertarik dalam merancang antarmuka yang menarik, sederhana, dan mudah dipahami pengguna. Saya berusaha menciptakan desain yang tidak hanya estetis, tetapi juga memberikan pengalaman pengguna yang nyaman dan efisien.</p>
+          <a href="#portfolio" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+      <h2 class="heading">Latest <span>Project</span></h2>
+      <div class="portfolio-container">
+        <div class="portfolio-box">
+          <img src="https://via.placeholder.com/400x300" alt="Project 1">
+          <div class="portfolio-layer">
+            <h4>Web Developer</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <a href="#"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+        <div class="portfolio-box">
+          <img src="https://via.placeholder.com/400x300" alt="Project 2">
+          <div class="portfolio-layer">
+            <h4>UI/UX Designer</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <a href="#"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+        <div class="portfolio-box">
+          <img src="https://via.placeholder.com/400x300" alt="Project 3">
+          <div class="portfolio-layer">
+            <h4>Junior Web Developer</h4>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <a href="#"><i class='bx bx-link-external'></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h2 class="heading">Contact <span>Me</span></h2>
+      <p class="contact-description">Silakan hubungi saya langsung melalui email, telepon, atau LinkedIn</p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class='bx bx-envelope'></i>
+          <h3>Email</h3>
+          <p><a href="mailto:fernanda.ziyad@example.com">fernandaziyad382@gmail.com</a></p>
+        </div>
+        <div class="contact-card">
+          <i class='bx bx-phone'></i>
+          <h3>Telepon</h3>
+          <p><a href="https://wa.me/6283163114474" target="_blank">Chat WhatsApp</a></p>
+        </div>
+        <div class="contact-card">
+          <i class='bx bxl-linkedin-square'></i>
+          <h3>LinkedIn</h3>
+          <p><a href="https://www.linkedin.com/in/fernanda-ziyad" target="_blank" rel="noopener noreferrer">linkedin.com/in/fernanda-ziyad</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-text">
+        <p>Copyright &copy; 2024 by Your Name | All Rights Reserved.</p>
+      </div>
+      <div class="footer-iconTop">
+        <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+      </div>
+    </footer>
+
+    <!-- External Libraries -->
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
